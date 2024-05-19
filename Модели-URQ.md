@@ -24,18 +24,22 @@ classDiagram
 title: Виды инструкций URQ
 ---
 classDiagram
+    class Instruction {
+        +Instruction? Previous
+        +Instruction? Next
+    }
     Instruction <|-- LabelInstruction
-    LabelInstruction : +String Label
+    LabelInstruction : +string Label
     
     Instruction <|-- PrintInstruction
-    PrintInstruction : +String Text
-    PrintInstruction <|-- PrintWithoutLineInstruction
+    PrintInstruction : +URQString? Text
+    PrintInstruction <|-- PrintWithoutLineIntruction
     PrintInstruction <|-- PrintWithLineInstruction
 
     Instruction <|-- ButtonInstruction
     class ButtonInstruction {
         +LabelInstruction Label
-        +String Text
+        +URQString Text
     } 
 
     Instruction <|-- EndInstruction
