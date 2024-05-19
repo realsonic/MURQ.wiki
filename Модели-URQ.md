@@ -11,6 +11,12 @@ classDiagram
     class CurrentLocation{
         +string Text
     }
+    
+    CurrentLocation "1" --> "0..*" Button : содержит
+    class Button{
+        +String Text
+        +LabelInstruction Label
+    }
 ```
 
 ```mermaid
