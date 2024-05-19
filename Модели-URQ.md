@@ -1,15 +1,29 @@
 ```mermaid
+---
+title: Основная диаграмма плеера
+---
 classDiagram
     Game --> Quest : ссылается
     
     Quest "1" o-- "0..*" Instruction : содержит
+    
+    Game *-- CurrentLocation : вычисляет
+    class CurrentLocation{
+        +string Text
+    }
+```
 
+```mermaid
+---
+title: Виды инструкций URQ
+---
+classDiagram
     Instruction <|-- LabelInstruction
     LabelInstruction : +String Label
     
     Instruction <|-- PrintInstruction
     PrintInstruction : +String Text
-    PrintInstruction <|-- PrintWithoutLineIntruction
+    PrintInstruction <|-- PrintWithoutLineInstruction
     PrintInstruction <|-- PrintWithLineInstruction
 
     Instruction <|-- ButtonInstruction
@@ -19,9 +33,5 @@ classDiagram
     } 
 
     Instruction <|-- EndInstruction
-    
-    Game *-- CurrentLocation : вычисляет
-    class CurrentLocation{
-        +string Text
-    }
 ```
+
