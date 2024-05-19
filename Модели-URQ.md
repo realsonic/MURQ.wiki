@@ -10,7 +10,7 @@ classDiagram
     Instruction <|-- PrintInstruction
     PrintInstruction : +String Text
     PrintInstruction <|-- PrintWithoutLineIntruction
-    PrintInstruction <|-- PrintWithLineIntruction
+    PrintInstruction <|-- PrintWithLineInstruction
 
     Instruction <|-- ButtonInstruction
     class ButtonInstruction {
