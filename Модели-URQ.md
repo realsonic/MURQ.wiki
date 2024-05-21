@@ -28,19 +28,21 @@ classDiagram
         +Instruction? Previous
         +Instruction? Next
     }
+    
     Instruction <|-- LabelInstruction
     LabelInstruction : +string Label
     
     Instruction <|-- PrintInstruction
-    PrintInstruction : +URQString? Text
-    PrintInstruction <|-- PrintWithoutLineIntruction
-    PrintInstruction <|-- PrintWithLineInstruction
+    class PrintInstruction {
+        +string Text
+        +bool IsNewLine
+    }
 
     Instruction <|-- ButtonInstruction
     class ButtonInstruction {
         +LabelInstruction Label
-        +URQString Text
-    } 
+        +string Text
+    }
 
     Instruction <|-- EndInstruction
 ```
