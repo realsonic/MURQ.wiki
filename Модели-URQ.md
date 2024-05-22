@@ -3,8 +3,12 @@
 title: Основная диаграмма плеера
 ---
 classDiagram
+    class Game {
+        +OnCurrentLocationChanged
+        +start()
+    }
+
     Game --> Quest : ссылается
-    
     Quest "1" o-- "0..*" Instruction : содержит
     
     Game *-- CurrentLocation : вычисляет
