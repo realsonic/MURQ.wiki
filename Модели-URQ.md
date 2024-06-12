@@ -4,22 +4,27 @@ title: Основная диаграмма плеера
 ---
 classDiagram
     class Game {
-        +OnCurrentLocationChanged
-        +start()
+        +OnLocationChanged
+        +Start()
     }
 
     Game --> Quest : ссылается
     Quest "1" o-- "0..*" Instruction : содержит
+    class Instruction{
+        +Run(IGameContext)
+    }
+    <<abstract>> Instruction
     
     Game *-- CurrentLocation : вычисляет
     class CurrentLocation{
+        +string Name
         +string Text
     }
     
-    CurrentLocation "1" --> "0..*" Button : содержит
+    CurrentLocation "1" o-- "0..*" Button : содержит
     class Button{
-        +String Text
-        +LabelInstruction Label
+        +String Caption
+        +Press()
     }
 ```
 
