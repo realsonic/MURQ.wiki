@@ -34,23 +34,20 @@ title: Виды инструкций URQ
 ---
 classDiagram
     class Instruction {
-        +Instruction? Previous
-        +Instruction? Next
+        +Run(IGameContext)
     }
+    <<asbtract>> Instruction
     
     Instruction <|-- LabelInstruction
     LabelInstruction : +string Label
     
     Instruction <|-- PrintInstruction
-    class PrintInstruction {
-        +string Text
-        +bool IsNewLine
-    }
+    PrintInstruction : +string Text
 
     Instruction <|-- ButtonInstruction
     class ButtonInstruction {
+        +string Caption
         +LabelInstruction Label
-        +string Text
     }
 
     Instruction <|-- EndInstruction
