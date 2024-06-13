@@ -5,6 +5,10 @@
 Основные заинтересованные: Adjenta, Maria. `rnd10` от Terracon.
 
 ## Ключевые пожелания
+* переменные
+* сравнения значений
+* if-then-else
+* goto
 * `proc`
 * системные переменные `current_loc`, `previous_loc`
 * `rnd`
