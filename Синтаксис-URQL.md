@@ -14,15 +14,15 @@ classDiagram
     }
     <<abstract>> Token
 
-    Token <|-- StatementToken
-    <<abstract>> StatementToken
-    note for StatementToken "Общий токен инструкции"
+    Token <|-- Statement
+    <<abstract>> Statement
+    note for Statement "Общий токен инструкции"
 
-    StatementToken <|-- PrintToken
-    class PrintToken {
+    Statement <|-- Print
+    class Print {
         +string Text
     }
-    note for PrintToken "Токен p/pln"
+    note for Print "Токен p/pln"
 ```
 
 # Лексемы
