@@ -5,6 +5,26 @@
 ### `statements`
 ![image](https://github.com/user-attachments/assets/3b3c516a-8d2c-41db-8280-6458853313ad)
 
+# Токены
+```mermaid
+classDiagram
+    class Token {
+        +string Lexeme
+        +Position Position
+    }
+    <<abstract>> Token
+
+    Token <|-- StatementToken
+    <<abstract>> StatementToken
+    note for StatementToken "Общий токен инструкции"
+
+    StatementToken <|-- PrintToken
+    class PrintToken {
+        +string Text
+    }
+    note for PrintToken "Токен p/pln"
+```
+
 # Лексемы
 
 | Токен | Значение | Лексема | Пример | Комментарий |
