@@ -1,6 +1,9 @@
 # Синтаксическая диаграмма
 ![image](https://github.com/user-attachments/assets/61c522e3-2a36-45e7-a89f-48a6e486ff80)
 
+## Адаптация рекурсий
+![image](https://github.com/user-attachments/assets/3b3c516a-8d2c-41db-8280-6458853313ad)
+
 # Лексемы
 
 | Токен | Значение | Лексема | Пример | Комментарий |
