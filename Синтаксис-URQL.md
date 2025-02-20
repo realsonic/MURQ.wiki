@@ -1,5 +1,5 @@
 # Синтаксическая диаграмма
-![image](https://github.com/user-attachments/assets/7f54669a-5d3f-462e-a9f1-c762bb2a887a)
+![image](https://github.com/user-attachments/assets/61c522e3-2a36-45e7-a89f-48a6e486ff80)
 
 # Лексемы
 
