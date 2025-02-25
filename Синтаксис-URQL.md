@@ -1,11 +1,11 @@
 **Примечание.** На странице представлен формальный синтаксис URQL. Он находится в стадии разработки и будет дополняться.
 
 # Синтаксическая диаграмма
-![image](https://github.com/user-attachments/assets/61c522e3-2a36-45e7-a89f-48a6e486ff80)
+![image](https://github.com/user-attachments/assets/e14dd02e-d7e1-41b6-aa73-b0f2d9f07d5b)
 
 ## Адаптация рекурсий
 ### `statements`
-![image](https://github.com/user-attachments/assets/3b3c516a-8d2c-41db-8280-6458853313ad)
+![image](https://github.com/user-attachments/assets/38ba38a9-b5e7-4626-ae5f-0c6040733254)
 
 # Токены
 ```mermaid
