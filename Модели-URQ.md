@@ -9,11 +9,11 @@ classDiagram
     }
 
     Game --> Quest : ссылается
-    Quest "1" o-- "0..*" Instruction : содержит
-    class Instruction{
+    Quest "1" o-- "0..*" Statement : содержит
+    class Statement{
         +Run(IGameContext)
     }
-    <<abstract>> Instruction
+    <<abstract>> Statement
     
     Game *-- CurrentLocation : вычисляет
     class CurrentLocation{
@@ -33,23 +33,26 @@ classDiagram
 title: Виды инструкций URQ
 ---
 classDiagram
-    class Instruction {
+    class Statement {
         +Run(IGameContext)
     }
-    <<asbtract>> Instruction
+    <<asbtract>> Statement
     
-    Instruction <|-- LabelInstruction
-    LabelInstruction : +string Label
+    Statement <|-- LabelStatement
+    LabelStatement : +string Label
     
-    Instruction <|-- PrintInstruction
-    PrintInstruction : +string Text
-
-    Instruction <|-- ButtonInstruction
-    class ButtonInstruction {
-        +string Caption
-        +LabelInstruction Label
+    Statement <|-- PrintStatement
+    class PrintStatement {
+        +string Text
+        +bool IsNewLineAtEnd
     }
 
-    Instruction <|-- EndInstruction
+    Statement <|-- ButtonStatement
+    class ButtonStatement {
+        +string Caption
+        +LabelStatement Label
+    }
+
+    Statement <|-- EndStatement
 ```
 
