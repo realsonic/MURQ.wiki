@@ -1,6 +1,7 @@
+# Основная диаграмма игры
 ```mermaid
 ---
-title: Основная диаграмма плеера
+title: Основная диаграмма игры
 ---
 classDiagram
     class Game {
@@ -28,6 +29,7 @@ classDiagram
     }
 ```
 
+# Виды инструкций URQ
 ```mermaid
 ---
 title: Виды инструкций URQ
