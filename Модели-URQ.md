@@ -56,5 +56,7 @@ classDiagram
     }
 
     Statement <|-- EndStatement
+
+    Statement <|-- ClearScreenStatement
 ```
 
