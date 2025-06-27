@@ -74,7 +74,7 @@ end
 **Платформы**: URQ_DOS, FireURQ
 **Лаборант**: Terracon
 ## Ход эксперимента
-![image](https://github.com/user-attachments/assets/04fbac65-5c35-42f8-b4f4-5c5161ec8107)
+![image](https://raw.githubusercontent.com/wiki/realsonic/murq/URQExperiments/Experiment6-screen1.png)
 > Хм, и в досурке, и в фурке все пробелы после btn, и до первого символа обрезаются. теперь я понял, зачем #$
 ## Вывод
 Пробелы в начале надписей обрезаются.
