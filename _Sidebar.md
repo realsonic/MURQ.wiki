@@ -4,6 +4,6 @@
     - ✅ [[PoC0]]
     - ✅ [[PoC1]]
     - 🏗️ [[PoC2]]
-  - 🔨  Minimal Viable Product (MVP)
+  - 🔨  Minimum Viable Product (MVP)
     - 🏗️ [[MVP0]]
     - 📅 [[MVPX]]
