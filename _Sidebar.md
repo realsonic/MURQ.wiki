@@ -2,13 +2,13 @@
 - 🏆 [[МурКон 0.5]]
 
 # 🗺️ [[Дорожная карта]]
+- 🔨  Minimum Viable Product (MVP)
+  - 🏗️ [[MVP0]]
+  - 📅 [[MVPX]]
 - 🔎 Proof of Concept (PoC)
   - ✅ [[PoC0]]
   - ✅ [[PoC1]]
   - 🏗️ [[PoC2]]
-- 🔨  Minimum Viable Product (MVP)
-  - 🏗️ [[MVP0]]
-  - 📅 [[MVPX]]
 
 # 📖 Справка
 - ❓ [[F.A.Q.]]
