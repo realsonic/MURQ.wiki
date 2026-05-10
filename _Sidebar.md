@@ -8,7 +8,7 @@
 - 🔎 Proof of Concept (PoC)
   - ✅ [[PoC0]]
   - ✅ [[PoC1]]
-  - 🏗️ [[PoC2]]
+  - ✅ [[PoC2]]
 
 # 📖 Справка
 - ❓ [[F.A.Q.]]
